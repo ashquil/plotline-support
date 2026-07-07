@@ -1,0 +1,19 @@
+name: svc-exporter
+repo: ashquil/svc-exporter
+kind: service
+description: Plotline Analytics (fictional demo company) — svc-exporter
+language: Python
+topics: []
+owner:
+  - ashquil
+codeowners_path: CODEOWNERS
+default_branch: main
+archived: false
+last_pushed: "2026-07-06T20:27:53Z"
+manifests:
+  - requirements.txt
+dependencies_raw:
+  - boto3
+  - plotline-common
+internal_dependencies:
+  - plotline-common

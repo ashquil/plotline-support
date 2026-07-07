@@ -1,0 +1,15 @@
+name: plotline-docs
+repo: ashquil/plotline-docs
+kind: docs
+description: Plotline Analytics (fictional demo company) — plotline-docs
+language: ""
+topics: []
+owner:
+  - ashquil
+codeowners_path: CODEOWNERS
+default_branch: main
+archived: false
+last_pushed: "2026-07-06T20:28:04Z"
+manifests: []
+dependencies_raw: []
+internal_dependencies: []

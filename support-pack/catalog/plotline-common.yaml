@@ -1,0 +1,19 @@
+name: plotline-common
+repo: ashquil/plotline-common
+kind: component
+description: Plotline Analytics (fictional demo company) — plotline-common
+language: Python
+topics: []
+owner:
+  - ashquil
+codeowners_path: CODEOWNERS
+default_branch: main
+archived: false
+last_pushed: "2026-07-06T20:27:46Z"
+manifests:
+  - pyproject.toml
+dependencies_raw:
+  - boto3
+  - pyyaml
+  - requests
+internal_dependencies: []

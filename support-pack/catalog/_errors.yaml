@@ -1,0 +1,41 @@
+# Error-string index (generated; regenerate via `catalog import`)
+plotline-common:
+  - text: "could not load customer config for %s: file missing or malformed"
+    at: "plotline_common/config.py:19"
+  - text: "could not load customer config: file missing or malformed"
+    at: "plotline_common/config.py:20"
+  - text: "customer config rejected: org_id is a required field"
+    at: "plotline_common/config.py:22"
+  - text: "s3 credential refresh failed: token endpoint returned non-200 status"
+    at: "plotline_common/storage.py:32"
+  - text: s3 credential refresh failed after retries; exports cannot proceed
+    at: "plotline_common/storage.py:34"
+svc-ingest:
+  - text: event payload exceeds property limit of 64 keys
+    at: "app.py:20"
+  - text: "event rejected: workspace_id missing from payload"
+    at: "app.py:22"
+  - text: "dropped event for workspace %s: %s"
+    at: "app.py:30"
+  - text: "dropped event: workspace belongs to suspended organisation"
+    at: "app.py:34"
+  - text: organisation suspended
+    at: "app.py:35"
+svc-exporter:
+  - text: "export skipped: unsupported path template token"
+    at: "exporter.py:26"
+  - text: "file transfer failed partway: giving up after retries"
+    at: "exporter.py:60"
+  - text: bucket listing slow on large prefixes; consider pagination
+    at: "exporter.py:62"
+  - text: "usage: scheduler.py [day|hour]"
+    at: "scheduler.py:14"
+  - text: "export run failed for customer %s; continuing with remaining customers"
+    at: "scheduler.py:19"
+svc-reports:
+  - text: "could not load customer config: file missing or malformed"
+    at: "config.js:15"
+  - text: "report generation failed for workspace ${workspaceId}: template not found"
+    at: "index.js:20"
+  - text: "unknown report template: ${name}"
+    at: "render.js:7"

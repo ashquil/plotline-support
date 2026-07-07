@@ -1,0 +1,27 @@
+# Provenance: hand-written test fixture (fictional company: Plotline Analytics).
+
+tiers:
+  - name: L1
+    description: front-line support
+    can_resolve: documented issues, runbook procedures, customer config changes in the admin UI
+    tools: admin UI, docs, ticket history
+  - name: L2
+    description: technical support engineers
+    can_resolve: reproduce bugs, read logs and code, apply config/data fixes including PRs
+    tools: admin UI, docs, ticket history, cloud logs, GitHub read, config-repo PRs
+
+escalation_tracks:
+  - from: L1
+    to: L2
+    when: can't resolve or explain with runbooks and the admin UI
+  - from: L2
+    to: platform-team
+    when: code-level product bug (not config); platform team owns all services
+
+emergency_path:
+  trigger_process: page the on-call via the #incidents channel; do not walk the tier ladder
+  notify: support lead + on-call engineer
+
+escalation_contract:
+  reference: none (fictional)
+  extra_fields: []

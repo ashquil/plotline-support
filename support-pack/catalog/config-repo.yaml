@@ -1,0 +1,15 @@
+name: config-repo
+repo: ashquil/config-repo
+kind: config
+description: Plotline Analytics (fictional demo company) — config-repo
+language: ""
+topics: []
+owner:
+  - ashquil
+codeowners_path: CODEOWNERS
+default_branch: main
+archived: false
+last_pushed: "2026-07-06T20:28:00Z"
+manifests: []
+dependencies_raw: []
+internal_dependencies: []

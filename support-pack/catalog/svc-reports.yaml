@@ -1,0 +1,17 @@
+name: svc-reports
+repo: ashquil/svc-reports
+kind: service
+description: Plotline Analytics (fictional demo company) — svc-reports
+language: JavaScript
+topics: []
+owner:
+  - ashquil
+codeowners_path: CODEOWNERS
+default_branch: main
+archived: false
+last_pushed: "2026-07-06T20:27:56Z"
+manifests:
+  - package.json
+dependencies_raw:
+  - js-yaml
+internal_dependencies: []

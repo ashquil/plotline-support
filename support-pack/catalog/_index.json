@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "imported_at": "2026-07-06T20:28:56+00:00",
+    "source": "ashquil/plotline-common,ashquil/svc-ingest,ashquil/svc-exporter,ashquil/svc-reports,ashquil/config-repo,ashquil/plotline-docs",
+    "tool_version": "0.3.0",
+    "entity_count": 6,
+    "error_string_count": 18,
+    "authenticated": true
+  },
+  "entities": [
+    {
+      "name": "plotline-common",
+      "repo": "ashquil/plotline-common",
+      "kind": "component",
+      "description": "Plotline Analytics (fictional demo company) \u2014 plotline-common",
+      "language": "Python",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:27:46Z",
+      "manifests": [
+        "pyproject.toml"
+      ],
+      "dependencies_raw": [
+        "boto3",
+        "pyyaml",
+        "requests"
+      ],
+      "internal_dependencies": []
+    },
+    {
+      "name": "svc-ingest",
+      "repo": "ashquil/svc-ingest",
+      "kind": "service",
+      "description": "Plotline Analytics (fictional demo company) \u2014 svc-ingest",
+      "language": "Python",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:27:50Z",
+      "manifests": [
+        "requirements.txt"
+      ],
+      "dependencies_raw": [
+        "fastapi",
+        "plotline-common",
+        "uvicorn"
+      ],
+      "internal_dependencies": [
+        "plotline-common"
+      ]
+    },
+    {
+      "name": "svc-exporter",
+      "repo": "ashquil/svc-exporter",
+      "kind": "service",
+      "description": "Plotline Analytics (fictional demo company) \u2014 svc-exporter",
+      "language": "Python",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:27:53Z",
+      "manifests": [
+        "requirements.txt"
+      ],
+      "dependencies_raw": [
+        "boto3",
+        "plotline-common"
+      ],
+      "internal_dependencies": [
+        "plotline-common"
+      ]
+    },
+    {
+      "name": "svc-reports",
+      "repo": "ashquil/svc-reports",
+      "kind": "service",
+      "description": "Plotline Analytics (fictional demo company) \u2014 svc-reports",
+      "language": "JavaScript",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:27:56Z",
+      "manifests": [
+        "package.json"
+      ],
+      "dependencies_raw": [
+        "js-yaml"
+      ],
+      "internal_dependencies": []
+    },
+    {
+      "name": "config-repo",
+      "repo": "ashquil/config-repo",
+      "kind": "config",
+      "description": "Plotline Analytics (fictional demo company) \u2014 config-repo",
+      "language": "",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:28:00Z",
+      "manifests": [],
+      "dependencies_raw": [],
+      "internal_dependencies": []
+    },
+    {
+      "name": "plotline-docs",
+      "repo": "ashquil/plotline-docs",
+      "kind": "docs",
+      "description": "Plotline Analytics (fictional demo company) \u2014 plotline-docs",
+      "language": "",
+      "topics": [],
+      "owner": [
+        "ashquil"
+      ],
+      "codeowners_path": "CODEOWNERS",
+      "default_branch": "main",
+      "archived": false,
+      "last_pushed": "2026-07-06T20:28:04Z",
+      "manifests": [],
+      "dependencies_raw": [],
+      "internal_dependencies": []
+    }
+  ],
+  "errors": {
+    "plotline-common": [
+      {
+        "text": "could not load customer config for %s: file missing or malformed",
+        "file": "plotline_common/config.py",
+        "line": 19
+      },
+      {
+        "text": "could not load customer config: file missing or malformed",
+        "file": "plotline_common/config.py",
+        "line": 20
+      },
+      {
+        "text": "customer config rejected: org_id is a required field",
+        "file": "plotline_common/config.py",
+        "line": 22
+      },
+      {
+        "text": "s3 credential refresh failed: token endpoint returned non-200 status",
+        "file": "plotline_common/storage.py",
+        "line": 32
+      },
+      {
+        "text": "s3 credential refresh failed after retries; exports cannot proceed",
+        "file": "plotline_common/storage.py",
+        "line": 34
+      }
+    ],
+    "svc-ingest": [
+      {
+        "text": "event payload exceeds property limit of 64 keys",
+        "file": "app.py",
+        "line": 20
+      },
+      {
+        "text": "event rejected: workspace_id missing from payload",
+        "file": "app.py",
+        "line": 22
+      },
+      {
+        "text": "dropped event for workspace %s: %s",
+        "file": "app.py",
+        "line": 30
+      },
+      {
+        "text": "dropped event: workspace belongs to suspended organisation",
+        "file": "app.py",
+        "line": 34
+      },
+      {
+        "text": "organisation suspended",
+        "file": "app.py",
+        "line": 35
+      }
+    ],
+    "svc-exporter": [
+      {
+        "text": "export skipped: unsupported path template token",
+        "file": "exporter.py",
+        "line": 26
+      },
+      {
+        "text": "file transfer failed partway: giving up after retries",
+        "file": "exporter.py",
+        "line": 60
+      },
+      {
+        "text": "bucket listing slow on large prefixes; consider pagination",
+        "file": "exporter.py",
+        "line": 62
+      },
+      {
+        "text": "usage: scheduler.py [day|hour]",
+        "file": "scheduler.py",
+        "line": 14
+      },
+      {
+        "text": "export run failed for customer %s; continuing with remaining customers",
+        "file": "scheduler.py",
+        "line": 19
+      }
+    ],
+    "svc-reports": [
+      {
+        "text": "could not load customer config: file missing or malformed",
+        "file": "config.js",
+        "line": 15
+      },
+      {
+        "text": "report generation failed for workspace ${workspaceId}: template not found",
+        "file": "index.js",
+        "line": 20
+      },
+      {
+        "text": "unknown report template: ${name}",
+        "file": "render.js",
+        "line": 7
+      }
+    ]
+  }
+}
